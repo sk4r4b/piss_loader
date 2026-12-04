@@ -3,7 +3,7 @@ piss-loader
 
 <img src="res/mannekenpis.png"/>
 
-*Patching IAT Super Swagg*
+*Patching IAT Super Swagg - weaponizing chrome native communication*
 
 > [!CAUTION]
 > Understand that this is first a PoC it is not functional operationally. This is
@@ -80,6 +80,7 @@ This is exactly what piss_loader does to a exe.
 
 ## Screenshot
 <img src="res/full_circle_running_on_windows.png"/>
+<img src="res/bridge_side.png"/>
 
 ## Project structure
 The main thing that will be interesting to you reader is clearly the loader that
