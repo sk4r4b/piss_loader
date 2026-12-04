@@ -14,6 +14,8 @@ piss-loader
 I like the mannekenpis and to celebrate Belgium culture he is the maskot here thanks
 to this super vibe generated image `<3`.
 
+Read the write-up [here](https://leosmith.wtf/blog/weaponizing-chrome-native-messaging.html).
+
 The main target for this project in my head where process based firewalls. In some
 cases random `.exe` cannot connect to external websites whereas chrome can. Chrome
 can execute a `.exe` and communicate with it via it's native protocol which got me
