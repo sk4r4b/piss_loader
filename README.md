@@ -3,7 +3,7 @@ piss-loader
 
 <img src="res/mannekenpis.png"/>
 
-*Patching IAT Super Swagg - weaponizing chrome native communication*
+*Patching IAT Super Swagg - weaponizing chrome native communication - not to be confused with pisloader that obviously uses dns because it just has one s*
 
 > [!CAUTION]
 > Understand that this is first a PoC it is not functional operationally. This is
