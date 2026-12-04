@@ -1,0 +1,9 @@
+{
+  "name": "piss_loader",
+  "description": "PISS",
+  "path": "piss.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://abpcpolpbnallccbhjcfhpkdglkilcbf/"
+  ]
+}
